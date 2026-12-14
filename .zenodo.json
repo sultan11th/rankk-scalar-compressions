@@ -1,0 +1,13 @@
+{
+  "title": "Rank-k scalar compressions: bounds for quantum anticliques, exact values of the lower quantum Turán number, Lean formalization",
+  "upload_type": "software",
+  "description": "Paper, Lean 4 formalization (Mathlib only) and numerical material for the following result. An operator system of dimension D in M_n has a quantum k-anticlique when (a) k ≥ 2, D ≥ 4 and n ≥ kD − 2, or (b) 0 ≤ δ < k, D ≥ δ² + 1 and n ≥ kD − δ, or (c) D ≥ k² + 1 and n ≥ kD − k. This gives new exact values of Weaver's lower quantum Turán number, for example T↓(10,2) = 5. The proofs were developed with an AI system (Claude Code, models Claude Opus 5.5 and Claude Fable 5.2) under the author's direction and are verified in Lean. Partial result for Physics Commons problem PC-862.",
+  "creators": [
+    { "name": "Abylkairov, Sultan", "affiliation": "Astana IT University" }
+  ],
+  "license": "Apache-2.0",
+  "keywords": ["operator systems", "quantum anticliques", "quantum Turán problem", "higher rank numerical range", "quantum error correction", "Lean 4", "Mathlib"],
+  "related_identifiers": [
+    { "identifier": "https://github.com/OpenRSI-Foundation/physics-commons/issues/879", "relation": "isSupplementTo", "scheme": "url" }
+  ]
+}
